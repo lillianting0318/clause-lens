@@ -1,0 +1,25 @@
+# envs
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# secrets
+.env
+
+# data & models (never commit — too large + licensing)
+data/
+models/
+wandb/
+
+# os / editor
+.DS_Store
+.vscode/
+.idea/
+
+# experiment outputs
+eval/results/
+eval/*.csv
+eval/*.json
+!eval/.gitkeep
