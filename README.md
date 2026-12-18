@@ -36,8 +36,8 @@ tests/           pytest
 ## Milestones
 
 - [x] M0 — Setup
-- [ ] M1 — Data (segment, label, split)
-- [ ] M2 — TF-IDF + LR baseline
+- [x] M1 — Data (segment, label, split) — 43,589 clauses, 91.8% unlabeled, ~10% span-level noise
+- [x] M2 — TF-IDF + LR baseline — **test macro-F1 0.686, macro PR-AUC 0.720**
 - [ ] M3 — Fine-tuned transformer
 - [ ] M4 — Open-source vs commercial LLMs
 - [ ] M5 — LangGraph agent + validator + FastAPI
