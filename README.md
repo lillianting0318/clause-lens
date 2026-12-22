@@ -38,7 +38,7 @@ tests/           pytest
 - [x] M0 — Setup
 - [x] M1 — Data (segment, label, split) — 43,589 clauses, 91.8% unlabeled, ~10% span-level noise
 - [x] M2 — TF-IDF + LR baseline — **test macro-F1 0.686, macro PR-AUC 0.720**
-- [ ] M3 — Fine-tuned transformer
+- [x] M3 — Fine-tuned transformer (LegalBERT) — **test macro-F1 0.752, macro PR-AUC 0.772** (+6.6 F1 vs M2)
 - [ ] M4 — Open-source vs commercial LLMs
 - [ ] M5 — LangGraph agent + validator + FastAPI
 - [ ] M6 — Ship (README, CI, pin)
