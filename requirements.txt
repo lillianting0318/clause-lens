@@ -8,5 +8,9 @@ pandas>=2.1.0
 numpy>=1.26.0
 scikit-learn>=1.3.0
 
-# M2+ added in later milestones:
-#   transformers, torch, datasets, langgraph, langchain, groq, google-generativeai, fastapi, uvicorn, pytest
+# M3 — fine-tuning (preinstalled on Colab)
+torch>=2.3
+transformers>=4.44
+
+# Added in later milestones:
+#   langgraph, langchain, groq, google-generativeai, fastapi, uvicorn, pytest
